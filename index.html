@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boilermaker Pro Workapp</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero-card">
+        <div>
+          <p class="eyebrow">⚒️ Boilermaker Pro</p>
+          <h1>Work Calendar</h1>
+          <p class="hero-copy">Click any day to track hours, company, work status, expenses, and a color-coded status marker.</p>
+        </div>
+        <div class="legend" aria-label="Work status color legend">
+          <span class="legend-pill status-hire">Hire</span>
+          <span class="legend-pill status-layoff">Layoff</span>
+          <span class="legend-pill status-fired">Fired</span>
+        </div>
+      </section>
+
+      <div class="workspace">
+        <section class="calendar-card" aria-label="Monthly work calendar">
+          <header class="calendar-header">
+            <button type="button" id="previousMonth" aria-label="Previous month">‹</button>
+            <h2><span aria-hidden="true">📅</span> <span id="monthTitle"></span></h2>
+            <button type="button" id="nextMonth" aria-label="Next month">›</button>
+          </header>
+          <div class="weekdays" aria-hidden="true">
+            <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+          </div>
+          <div class="calendar-grid" id="calendarGrid"></div>
+        </section>
+
+        <aside class="editor-card">
+          <p class="eyebrow">Daily Details</p>
+          <h2 id="selectedDateTitle"></h2>
+          <div id="statusBanner" class="status-banner status-hire">Hire</div>
+
+          <label>
+            Hours
+            <input id="hoursInput" type="number" min="0" step="0.25" placeholder="Example: 10" />
+          </label>
+
+          <label>
+            Company
+            <input id="companyInput" type="text" placeholder="Company or contractor name" />
+          </label>
+
+          <label>
+            Work Status
+            <select id="workStatusInput">
+              <option value="Hire">Hire</option>
+              <option value="Layoff">Layoff</option>
+              <option value="Fired">Fired</option>
+            </select>
+          </label>
+
+          <label>
+            Expenses
+            <div class="money-input">
+              <span aria-hidden="true">$</span>
+              <input id="expensesInput" type="number" min="0" step="0.01" placeholder="0.00" />
+            </div>
+          </label>
+
+          <p class="save-note">Entries save automatically in this browser.</p>
+        </aside>
+      </div>
+    </main>
+    <script src="/src/main.js"></script>
+  </body>
+</html>
