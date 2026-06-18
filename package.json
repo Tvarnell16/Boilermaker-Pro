@@ -1,0 +1,11 @@
+{
+  "name": "boilermaker-pro-workapp",
+  "version": "1.0.0",
+  "description": "Calendar-style work tracking app for boilermakers.",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "build": "node --check src/main.js"
+  },
+  "devDependencies": {}
+}
